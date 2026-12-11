@@ -1,0 +1,160 @@
+
+.home-page {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.home-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #1e293b;
+  color: white;
+}
+
+.home-navbar h2 {
+  margin: 0;
+  font-size: 27px;
+}
+
+.home-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.home-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-nav-links a:hover {
+  color: #38bdf8;
+}
+
+.nav-login {
+  background: #2563eb;
+  padding: 10px 20px;
+  border-radius: 7px;
+}
+
+.home-hero {
+  min-height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.hero-content p {
+  font-size: 19px;
+  line-height: 1.7;
+  color: #475569;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.explore-btn,
+.register-btn {
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.explore-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.register-btn {
+  background: white;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+}
+
+.home-features {
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.home-features h2 {
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.feature-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.feature-card h3 {
+  color: #1e40af;
+}
+
+.feature-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.home-footer {
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 700px) {
+  .home-navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .home-nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature-container {
+    grid-template-columns: 1fr;
+  }
+}
